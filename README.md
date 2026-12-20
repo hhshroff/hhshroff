@@ -1,50 +1,64 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Harsh Shroff, co-founder at Aperture. Cybersecurity in a world run by AI agents.">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
+    <img src="assets/hero-light.png" width="880" alt="Harsh Shroff. Cybersecurity × AI. Co-founder of Aperture. I build AI agents that act for people, and the security that makes them safe to trust.">
+  </picture>
+</p>
+
+<p align="center">
+  <img src="assets/speaking-njit.jpg" width="100%" alt="Harsh Shroff speaking on stage at NJIT.">
+</p>
+<p align="center"><sub>Speaking on cybersecurity at NJIT WiCyS.</sub></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.png">
+    <img src="assets/highlights-light.png" width="880" alt="Two companies co-founded, the first one exited. 7 million job postings tracked by the system I built. 109 languages spoken by Aperture's AI interviewer. Four backers and programmes behind the company.">
+  </picture>
 </p>
 
 <p align="center">
   <a href="https://usanews.com/newsroom/how-ai-is-changing-resumes-interviews-and-hiring-verification"><img src="assets/recognition.png" width="100%" alt="Featured in USA News. Backed by NVIDIA Inception, ElevenLabs and LvlUp Ventures. Supported by AWS for Startups. Member of NYC Founders Club."></a>
 </p>
 
-<p align="center">
-  <img src="assets/beliefs.svg" width="100%" alt="What I believe: looking for work should not itself be work. Talent is spread evenly, access is not. Trust should be proven once and carried everywhere. Security is part of the design, not a layer added later.">
-</p>
+## Now
 
-## Cybersecurity, in a world run by AI agents
+Co-founder of **[Aperture](https://aperturehq.ai)**. Currently working on guardrails for AI systems: how to keep agents that act for people inside the limits they were given.
 
-AI agents now act for people. They sign in, send applications and speak for someone who is not in the room. Every one of those actions is a security question: who is this, who sent them, and can the other side trust what arrives?
+## What I build
 
-That is the problem I work on. My training is in cybersecurity. My company, **[Aperture](https://aperturehq.ai)**, builds AI agents that find jobs and apply on a person's behalf, and the verification that lets an employer trust the person behind them.
+- **[AI agents that apply to jobs](https://aperturehq.ai/auto-apply/).** They find openings that fit a person and apply on that person's behalf.
+- **[Fraud detection](https://aperturehq.ai/candidate-fraud/).** Catches fake candidates before they reach a hiring team.
+- **[NeuralPrint](https://aperturehq.ai/neuralprint/).** Reads face, voice, movement and timing through a whole session to confirm the person on the call is real.
+- **[Identity verification](https://aperturehq.ai/candidate-verification/).** Checks a government ID against a live face before the first interview.
+- **[Biometric authentication](https://aperturehq.ai/biometric-authentication/).** A short face check at each later round, matched to the identity already on file.
+- **[Threat intelligence](https://aperturehq.ai/candidate-fraud/#threat-intel).** Fake candidates rarely target one company. This watches open threat feeds and what hiring and security teams report to each other.
 
-## AI-first
+## Research and practice
 
-I work the way I build. I direct several AI agents at once, including Claude, Devin and Astra, and keep the direction, the judgment and the final decision for myself.
+- **Voice AI agents.** Research on agents that hold a live spoken conversation, such as Aperture's AI interviewer, which works in 109 languages.
+- **Fuzz testing.** Testing how a payment system handles malformed input and recovers from errors.
+- **Application security.** Recent work against the OWASP standards.
+- **Security by default.** Post-quantum key exchange (X25519 with ML-KEM-768) on every connection, and identity verified before trust is extended.
+- **AI-first.** I direct several AI agents at once, including Claude, Devin and Astra, and keep the judgment and the final decision.
 
-<p align="center">
-  <img src="assets/agents.svg" width="100%" alt="One person directing several AI agents in parallel through plan, build, test and review.">
-</p>
+## Speaking and community
 
-## What Aperture does
-
-<p align="center">
-  <img src="assets/pipeline.svg" width="100%" alt="How an application travels: find, match, apply, verify, reply.">
-</p>
-
-AI agents find openings that fit a person, apply on their behalf and bring back the employers' replies. Every candidate who reaches an employer through Aperture can be verified as a real person.
-
-## Security by default
+- Cybersecurity speaker at NJIT WiCyS (Women in CyberSecurity)
+- Member of the ISC2 New Jersey Chapter
 
 <p align="center">
-  <img src="assets/handshake.svg" width="100%" alt="Every connection uses a hybrid post-quantum key exchange: X25519 with ML-KEM-768.">
+  <img src="assets/isc2-nj.jpg" width="100%" alt="Members of the ISC2 New Jersey Chapter with the chapter banner.">
 </p>
+<p align="center"><sub>With the ISC2 New Jersey Chapter.</sub></p>
 
-| Layer | How it is built |
-| --- | --- |
-| Key exchange | Hybrid post-quantum, X25519 with ML-KEM-768 (NIST FIPS 203), on every connection |
-| Passwords | Argon2id |
-| Sessions | HttpOnly cookies, with lockout after repeated failed attempts |
-| Tenancy | Each employer's data is isolated on every query |
-| Identity | Verified before trust is extended |
+## Credentials
+
+- M.S. in Cybersecurity, Stevens Institute of Technology
+- [CompTIA Security+](https://www.credly.com/badges/df11b9ba-063a-4f11-aab1-b5e7f80d0930), verified on Credly
+- Teaching assistant for the graduate course Information Security and the Law, Stevens Institute of Technology
+- Worked on IBM projects
+- Co-founder of técrave, a cybersecurity company
 
 ## Recognition
 
@@ -52,22 +66,7 @@ AI agents find openings that fit a person, apply on their behalf and bring back 
 - Backed by NVIDIA Inception, ElevenLabs and LvlUp Ventures
 - Supported by AWS for Startups
 - Member of NYC Founders Club
-- Official partner listings: [Ashby](https://www.ashbyhq.com/integrations-directory/aperture) and [Greenhouse](https://integrations.greenhouse.com/partners/aperture-labs-inc)
-
-## Background
-
-- M.S. in Cybersecurity, Stevens Institute of Technology
-- CompTIA Security+ certified
-- Teaching assistant for the graduate course Information Security and the Law, Stevens Institute of Technology
-- Co-founder of técrave, a cybersecurity company
-
-## From the data
-
-Aperture tracks about 7 million job postings. I publish what they show about getting hired. One finding: of 4.55 million job titles, under 1% say entry level, junior or new grad.
-
-<p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="A terminal session: whoami, the belief, the agents deploying, and the post-quantum handshake.">
-</p>
+- Partner listings: [Ashby](https://www.ashbyhq.com/integrations-directory/aperture) and [Greenhouse](https://integrations.greenhouse.com/partners/aperture-labs-inc)
 
 <p align="center">
   <a href="https://aperturehq.ai">aperturehq.ai</a> ·
