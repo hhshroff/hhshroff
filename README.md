@@ -24,13 +24,20 @@
 </p>
 
 <p align="center">
-  <a href="https://usanews.com/newsroom/how-ai-is-changing-resumes-interviews-and-hiring-verification"><img src="assets/marquee.svg" width="880" alt="Featured in USA News. Backed by NVIDIA Inception, ElevenLabs and LvlUp Ventures. Supported by AWS for Startups. Stevens Institute of Technology, IBM, CompTIA, ISC2 and NYC Founders Club."></a>
+  <a href="https://usanews.com/newsroom/how-ai-is-changing-resumes-interviews-and-hiring-verification"><img src="assets/recognition.svg" width="880" alt="Featured in USA News. Backed by NVIDIA Inception, ElevenLabs and LvlUp Ventures. Supported by AWS for Startups. Stevens Institute of Technology, IBM, CompTIA, ISC2 and NYC Founders Club."></a>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/focus-dark.svg">
     <img src="assets/focus-light.svg" width="880" alt="Now working on: guardrails for AI systems, voice AI agents, fuzz testing, OWASP application security.">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg">
+    <img src="assets/journey-light.svg" width="880" alt="The path so far: Stevens, técrave, exit, Aperture.">
   </picture>
 </p>
 
@@ -61,6 +68,13 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/agents-dark.svg">
     <img src="assets/agents-light.svg" width="880" alt="One person directing several AI agents in parallel, including Claude, Devin and Astra, through plan, build, test and review.">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/research-dark.svg">
+    <img src="assets/research-light.svg" width="880" alt="Research and practice: voice AI agents, face recognition, fuzz testing, guardrails for AI.">
   </picture>
 </p>
 
