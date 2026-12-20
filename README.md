@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" width="880" alt="Harsh Shroff. Cybersecurity × AI. Co-founder of Aperture. I build AI agents that act for people, and the security that makes them safe to trust.">
-  </picture>
+  <img src="assets/hero.svg" width="880" alt="Harsh Shroff, co-founder of Aperture. Cybersecurity × AI. An identity check runs on his photo: liveness confirmed, face matched, no threat signals, verified human.">
 </p>
 
 <p align="center">
@@ -25,13 +22,6 @@
 
 <p align="center">
   <a href="https://usanews.com/newsroom/how-ai-is-changing-resumes-interviews-and-hiring-verification"><img src="assets/recognition.svg" width="880" alt="Featured in USA News. Backed by NVIDIA Inception, ElevenLabs and LvlUp Ventures. Supported by AWS for Startups. Stevens Institute of Technology, IBM, CompTIA, ISC2 and NYC Founders Club."></a>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/focus-dark.svg">
-    <img src="assets/focus-light.svg" width="880" alt="Now working on: guardrails for AI systems, voice AI agents, fuzz testing, OWASP application security.">
-  </picture>
 </p>
 
 <p align="center">
