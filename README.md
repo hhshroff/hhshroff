@@ -6,6 +6,12 @@
 </p>
 
 <p align="center">
+  <a href="https://harshshroff.com">harshshroff.com</a> ·
+  <a href="https://www.linkedin.com/in/harshshroff/">LinkedIn</a> ·
+  <a href="https://aperturehq.ai">aperturehq.ai</a>
+</p>
+
+<p align="center">
   <img src="assets/speaking-njit.jpg" width="100%" alt="Harsh Shroff speaking on stage at NJIT.">
 </p>
 <p align="center"><sub>Speaking on cybersecurity at NJIT WiCyS.</sub></p>
@@ -48,9 +54,15 @@ Co-founder of **[Aperture](https://aperturehq.ai)**. Currently working on guardr
 - Member of the ISC2 New Jersey Chapter
 
 <p align="center">
-  <img src="assets/isc2-nj.jpg" width="100%" alt="Members of the ISC2 New Jersey Chapter with the chapter banner.">
+  <img src="assets/isc2-nj.jpg" width="49%" alt="Members of the ISC2 New Jersey Chapter with the chapter banner.">
+  <img src="assets/isc2-picnic.jpg" width="49%" alt="Harsh Shroff with ISC2 New Jersey Chapter members at a chapter event.">
 </p>
 <p align="center"><sub>With the ISC2 New Jersey Chapter.</sub></p>
+
+<p align="center">
+  <img src="assets/njit-swe.jpg" width="420" alt="Harsh Shroff at NJIT beside a Society of Women Engineers banner.">
+</p>
+<p align="center"><sub>At NJIT.</sub></p>
 
 ## Credentials
 
