@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="880" alt="Harsh Shroff, co-founder of Aperture. Cybersecurity × AI. I build AI agents that act for people, and the security that makes them safe to trust.">
+  <img src="assets/hero.svg" width="880" alt="Harsh Shroff. Cybersecurity × AI. I build AI agents that act for people, and the security that makes them safe to trust.">
 </p>
 
 <p align="center">
