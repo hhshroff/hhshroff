@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="880" alt="Harsh Shroff, co-founder of Aperture. Cybersecurity × AI. An identity check runs on his photo: liveness confirmed, face matched, no threat signals, verified human.">
+  <img src="assets/hero.svg" width="880" alt="Harsh Shroff, co-founder of Aperture. Cybersecurity × AI. An identity check runs on his photo: liveness confirmed, face matched, no threat signals.">
 </p>
 
 <p align="center">
