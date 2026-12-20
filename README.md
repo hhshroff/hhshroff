@@ -66,10 +66,14 @@ Co-founder of **[Aperture](https://aperturehq.ai)**. Currently working on guardr
 
 ## Credentials
 
+<p align="center">
+  <img src="assets/credentials.png" width="100%" alt="M.S. in Cybersecurity from Stevens Institute of Technology. CompTIA Security+ certified. Face recognition project with IBM. Member of the ISC2 New Jersey Chapter.">
+</p>
+
 - M.S. in Cybersecurity, Stevens Institute of Technology
 - [CompTIA Security+](https://www.credly.com/badges/df11b9ba-063a-4f11-aab1-b5e7f80d0930), verified on Credly
 - Teaching assistant for the graduate course Information Security and the Law at Stevens Institute of Technology, working under JoAnna Luna, an international technology lawyer now at Lockheed Martin
-- Built a criminal detection system as an IBM project, and hold IBM certifications
+- Built a face recognition system for criminal identification as an IBM project, and hold IBM certifications
 - Co-founder of técrave, a cybersecurity company
 
 ## Recognition
