@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="880" alt="Harsh Shroff, co-founder of Aperture. Cybersecurity × AI. An identity check runs on his photo: liveness confirmed, face matched, no threat signals.">
+  <img src="assets/hero.svg" width="880" alt="Harsh Shroff, co-founder of Aperture. Cybersecurity × AI. I build AI agents that act for people, and the security that makes them safe to trust.">
 </p>
 
 <p align="center">
@@ -7,14 +7,6 @@
   <a href="https://www.linkedin.com/in/harshshroff/">LinkedIn</a> ·
   <a href="https://x.com/h4rsh0rigin">X</a> ·
   <a href="https://aperturehq.ai">aperturehq.ai</a>
-</p>
-
-<p align="center">
-  <img src="assets/moments.png" width="880" alt="Harsh Shroff speaking on cybersecurity at NJIT, at NJIT beside a Society of Women Engineers banner, and with the ISC2 New Jersey Chapter.">
-</p>
-
-<p align="center">
-  <img src="assets/stats.svg" width="880" alt="Two companies co-founded, the first one exited. 7 million job postings tracked by the system I built. 109 languages spoken by the AI interviewer. Four backers and programmes behind the company.">
 </p>
 
 <p align="center">
@@ -71,6 +63,10 @@
   <a href="https://usanews.com/newsroom/how-ai-is-changing-resumes-interviews-and-hiring-verification">USA News feature</a> ·
   <a href="https://www.ashbyhq.com/integrations-directory/aperture">Ashby listing</a> ·
   <a href="https://integrations.greenhouse.com/partners/aperture-labs-inc">Greenhouse listing</a>
+</p>
+
+<p align="center">
+  <img src="assets/moments.png" width="880" alt="Harsh Shroff speaking on cybersecurity at NJIT, at NJIT beside a Society of Women Engineers banner, and with the ISC2 New Jersey Chapter.">
 </p>
 
 <p align="center">
