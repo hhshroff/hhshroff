@@ -54,7 +54,7 @@ Co-founder of **[Aperture](https://aperturehq.ai)**. Currently working on guardr
 - Member of the ISC2 New Jersey Chapter
 
 <p align="center">
-  <img src="assets/isc2-nj.jpg" width="49%" alt="Members of the ISC2 New Jersey Chapter with the chapter banner.">
+  <img src="assets/isc2-group.jpg" width="49%" alt="Members of the ISC2 New Jersey Chapter with the chapter banner.">
   <img src="assets/isc2-picnic.jpg" width="49%" alt="Harsh Shroff with ISC2 New Jersey Chapter members at a chapter event.">
 </p>
 <p align="center"><sub>With the ISC2 New Jersey Chapter.</sub></p>
