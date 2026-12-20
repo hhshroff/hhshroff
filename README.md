@@ -56,7 +56,7 @@ Co-founder of **[Aperture](https://aperturehq.ai)**. Currently working on guardr
 
 - M.S. in Cybersecurity, Stevens Institute of Technology
 - [CompTIA Security+](https://www.credly.com/badges/df11b9ba-063a-4f11-aab1-b5e7f80d0930), verified on Credly
-- Teaching assistant for the graduate course Information Security and the Law, Stevens Institute of Technology
+- Teaching assistant for the graduate course Information Security and the Law at Stevens Institute of Technology, working under JoAnna Luna, an international technology lawyer now at Lockheed Martin
 - Worked on IBM projects
 - Co-founder of técrave, a cybersecurity company
 
